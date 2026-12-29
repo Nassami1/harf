@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حرف</string>
+    <string name="a11y_label">حرف — تایپ صوتی</string>
+    <string name="a11y_desc">حرف یک حباب شناور کنار هر کادر متنی نشان می‌دهد. با لمس آن حرف بزنید تا متن فارسی، کاملاً آفلاین و روی خود گوشی، همان‌جا نوشته شود. حرف هیچ صدایی یا متنی را از گوشی خارج نمی‌کند.</string>
+    <string name="ime_label">حرف (صوتی)</string>
+    <string name="notif_channel">شنیدن صدا</string>
+    <string name="notif_listening">حرف در حال شنیدن است…</string>
+</resources>

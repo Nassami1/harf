@@ -1,0 +1,1 @@
+-keep class app.harf.voice.NativeAsr { native <methods>; *; }

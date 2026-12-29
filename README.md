@@ -8,7 +8,11 @@
 Harf provides offline Persian speech‑to‑text input on Android. When a text field is focused a floating bubble appears; tap it, speak, and the recognized text is inserted directly into the field – no internet connection is required.  
 
 **فارسی**  
-حرف یک ابزار تایپ صوتی آفلاین برای اندروید است. در هر برنامه‌ای که کادر متنی فعال باشد یک گوی شناور ظاهر می‌شود؛ با لمس آن، صحبت کنید و متن شناسایی‌شده بلافاصله در همان مکان درج می‌شود. هیچ نیازی به اتصال اینترنت ندارید.  
+
+
+"حرف" یک ابزار تایپ صوتی آفلاین برای اندروید است. در هر برنامه‌ای که کادر متنی فعال باشد یک گوی شناور ظاهر می‌شود؛ با لمس آن، صحبت کنید و متن شناسایی‌شده بلافاصله در همان مکان درج می‌شود. هیچ نیازی به اتصال اینترنت ندارید.  
+
+
 
 ---  
 
@@ -56,4 +60,4 @@ The Vazirmatn font used in the app is licensed under the SIL Open Font License (
 ### Contact / ارتباط  
 
 - GitHub repository for the TinyASR engine: https://github.com/dkaraush/tinyasr  
-- For bug reports and feature requests use the Issues tab of this repository.  
+- For bug reports and feature requests use the Issues tab of this repository.
